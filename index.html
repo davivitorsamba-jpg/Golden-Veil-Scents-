@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Golden Veil Scents</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Golden Veil Scents</h1>
+  <div>
+    <button onclick="openLogin()">Conta</button>
+    <button onclick="openCart()">Carrinho (<span id="cart-count">0</span>)</button>
+  </div>
+</header>
+
+<main id="products"></main>
+
+<!-- CARRINHO -->
+<div id="cart" class="modal">
+  <h2>Seu Carrinho</h2>
+  <div id="cart-items"></div>
+  <h3>Total: R$ <span id="total">0</span></h3>
+
+  <button onclick="finalizarPedido()">Finalizar Pedido</button>
+</div>
+
+<!-- LOGIN -->
+<div id="login" class="modal">
+  <h2>Conta</h2>
+  <input id="user" placeholder="Usuário">
+  <input id="pass" type="password" placeholder="Senha">
+  <input id="address" placeholder="Endereço">
+  <button onclick="saveUser()">Salvar</button>
+</div>
+
+<!-- PAGAMENTO -->
+<div id="payment" class="modal">
+  <h2>Pagamento Pix</h2>
+  <img src="images/pix.png" width="200">
+  <p>Escaneie e envie o comprovante</p>
+
+  <a id="whatsappBtn" target="_blank">Enviar comprovante</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
